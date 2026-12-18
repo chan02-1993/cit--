@@ -1,0 +1,22 @@
+# Imports go at the top
+from microbit import *
+
+
+# Code in a 'while True:' loop repeats forever
+
+x=2
+y=2
+
+while True:
+    if button_a.is_pressed():
+        display.set_pixel(x, y, 0)
+        x+=1
+        if x>4:
+            x=0
+    if button_b.is_pressed():
+        display.set_pixel(x, y, 0)
+        y+=1
+        if y>4:
+            y=0
+    display.set_pixel(x, y, 9)
+    sleep(50)
