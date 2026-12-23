@@ -3,3 +3,4 @@
 20261106 python while, 변수추적
 20261218 python while, microbit
 20261222 python for
+20261223 python 중첩반복문, 별찍기
