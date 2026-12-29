@@ -4,3 +4,4 @@
 20261218 python while, microbit
 20261222 python for
 20261223 python 중첩반복문, 별찍기
+20261223 python 리스트, 집합
